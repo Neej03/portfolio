@@ -58,13 +58,13 @@ export default function Projects() {
       {
         title: "Nexus Study Hub",
         link: "https://nexus-study-hub.vercel.app/",
-        bgColor: "#dc9317",
+        bgColor: "#0d4d3d",
         image: isMobile ? photo4 : img4,
       },
       {
         title: "Voice Of India",
         link: "https://voice-of-india-kappa.vercel.app/",
-        bgColor: "#dc9317",
+        bgColor: "#3884d3",
         image: isMobile ? photo5 : img5,
       },
     ],
